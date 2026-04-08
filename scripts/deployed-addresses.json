@@ -1,0 +1,21 @@
+{
+  "network": "base-mainnet",
+  "chainId": 8453,
+  "deployer": "0x76423A48C109E11c82dEBb6A3c2C99A2bF24090f",
+  "bridgeWallet": "0x76423A48C109E11c82dEBb6A3c2C99A2bF24090f",
+  "contracts": {
+    "HBUCKSToken": "0xa0bB21bE948e6d2EdD8Fa104ea2f19e214ff1307",
+    "HelbreathItems": "0x4740bE454CD1E29b770d7769d83c180343ADEa6e",
+    "TeamVesting": "0xD2fB5D21bC62f49306C786cC98e946125251Bca5"
+  },
+  "deployedAt": "2026-04-07T22:55:00.000Z",
+  "version": "v2",
+  "explorer": "https://basescan.org",
+  "notes": "v2 redeploy after security audit (2026-04-07). v1 contracts and v1 bridge wallet (0x7d9BB888...) were COMPROMISED — drain bot stole 0.0055 ETH after the SERVER_PRIVATE_KEY was accidentally committed to the public GitHub repo for ~3 hours. v1 contracts are abandoned. v2 includes ReentrancyGuard, Pausable, MIN/MAX_MINT_FEE bounds, mint zero-address checks, _uriLocked metadata immutability, burn approval check, and all events emitted on admin actions.",
+  "previousAbandoned": {
+    "HBUCKSToken_v1": "0x477812C1039740e103E2640A621A1a8Ce4Cc3cDD",
+    "HelbreathItems_v1": "0x31519432A1E7995F30005D3d71DEfe0b4c30CA37",
+    "TeamVesting_v1": "0xBd416eC022CeC24a0464295B13a7E1eB835b51B6",
+    "BridgeWallet_v1_compromised": "0x7d9BB888AAB176CD08EFe83653C26986AaF3dbF0"
+  }
+}
